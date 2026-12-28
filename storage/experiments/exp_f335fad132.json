@@ -1,0 +1,3556 @@
+{
+  "id": "exp_f335fad132",
+  "name": "Pilot Smoke Benchmark \u2014 C1 (A vs B vs C)",
+  "status": "partially_completed",
+  "dataset_id": "pilot_v1",
+  "dataset_hash": "286c0772b732c33a7d06c6ac421f8fafad5d1cec7b8e679a8a5618ab1e4bd486",
+  "model_name": "llama3.1:8b",
+  "embedding_model": "nomic-embed-text:latest",
+  "retrieval_strategy": "hybrid",
+  "top_k": 5,
+  "config": {
+    "name": "Pilot Smoke Benchmark \u2014 C1 (A vs B vs C)",
+    "description": "Real local Ollama llama3.1:8b evaluation on C1 Aster Components (T01 reconciliation, T02 profit, T03 risk).",
+    "dataset_id": "pilot_v1",
+    "agent_types": [
+      "baseline_rag",
+      "tool_agent",
+      "evidence_verified"
+    ],
+    "task_ids": [],
+    "companies": [
+      "C1"
+    ],
+    "split": "all",
+    "model_name": "llama3.1:8b",
+    "embedding_model": null,
+    "retrieval_strategy": "hybrid",
+    "top_k": 5,
+    "temperature": 0.0,
+    "repetitions": 1,
+    "random_seed": 42,
+    "verification_enabled": true,
+    "max_iterations": 4,
+    "max_execution_seconds": 600
+  },
+  "git_commit": null,
+  "runtime_ms": 454661.91,
+  "aggregate_metrics": {
+    "total_runs": 9,
+    "by_agent": {
+      "baseline_rag": {
+        "total_runs": 3,
+        "completed_runs": 2,
+        "failed_runs": 1,
+        "completion_rate": 0.6667,
+        "exact_task_success": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "numeric_accuracy": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.375,
+          "median": 0.375,
+          "std": 0.1768,
+          "n": 2,
+          "ci95": 0.245
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 24571.875,
+          "median": 24571.875,
+          "std": 6516.1658,
+          "n": 2,
+          "ci95": 9030.945
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 512.0,
+          "median": 512.0,
+          "std": 4.2426,
+          "n": 2,
+          "ci95": 5.88
+        },
+        "completion_tokens": {
+          "mean": 237.5,
+          "median": 237.5,
+          "std": 34.6482,
+          "n": 2,
+          "ci95": 48.02
+        }
+      },
+      "evidence_verified": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8333,
+          "median": 1.0,
+          "std": 0.2887,
+          "n": 3,
+          "ci95": 0.3267
+        },
+        "citation_recall": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "evidence_coverage": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 46347.0933,
+          "median": 32528.1,
+          "std": 26733.287,
+          "n": 3,
+          "ci95": 30251.5621
+        },
+        "tool_call_count": {
+          "mean": 14.0,
+          "median": 12.0,
+          "std": 4.3589,
+          "n": 3,
+          "ci95": 4.9326
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.3333,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "prompt_tokens": {
+          "mean": 1519.6667,
+          "median": 1112.0,
+          "std": 743.6493,
+          "n": 3,
+          "ci95": 841.5184
+        },
+        "completion_tokens": {
+          "mean": 578.0,
+          "median": 402.0,
+          "std": 361.6849,
+          "n": 3,
+          "ci95": 409.285
+        }
+      },
+      "tool_agent": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "citation_recall": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "evidence_coverage": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 27703.1167,
+          "median": 28223.3,
+          "std": 3599.3182,
+          "n": 3,
+          "ci95": 4073.0119
+        },
+        "tool_call_count": {
+          "mean": 5.6667,
+          "median": 5.0,
+          "std": 1.1547,
+          "n": 3,
+          "ci95": 1.3067
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 932.3333,
+          "median": 935.0,
+          "std": 133.02,
+          "n": 3,
+          "ci95": 150.5264
+        },
+        "completion_tokens": {
+          "mean": 319.0,
+          "median": 343.0,
+          "std": 66.34,
+          "n": 3,
+          "ci95": 75.0708
+        }
+      }
+    },
+    "by_category": {
+      "baseline_rag::profit": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 29179.5,
+          "median": 29179.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 509.0,
+          "median": 509.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 262.0,
+          "median": 262.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "baseline_rag::reconciliation": {
+        "total_runs": 1,
+        "completed_runs": 0,
+        "failed_runs": 1,
+        "completion_rate": 0.0,
+        "exact_task_success": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        }
+      },
+      "baseline_rag::risk": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 19964.25,
+          "median": 19964.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 515.0,
+          "median": 515.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 213.0,
+          "median": 213.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "evidence_verified::profit": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 29351.67,
+          "median": 29351.67,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 11.0,
+          "median": 11.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 1112.0,
+          "median": 1112.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 338.0,
+          "median": 338.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "evidence_verified::reconciliation": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 0.6667,
+          "median": 0.6667,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 0.6667,
+          "median": 0.6667,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.75,
+          "median": 0.75,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 32528.1,
+          "median": 32528.1,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 12.0,
+          "median": 12.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 1069.0,
+          "median": 1069.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 402.0,
+          "median": 402.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "evidence_verified::risk": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 77161.51,
+          "median": 77161.51,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 19.0,
+          "median": 19.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 2.0,
+          "median": 2.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 2378.0,
+          "median": 2378.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 994.0,
+          "median": 994.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "tool_agent::profit": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 28223.3,
+          "median": 28223.3,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 5.0,
+          "median": 5.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 798.0,
+          "median": 798.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 343.0,
+          "median": 343.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "tool_agent::reconciliation": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 0.3333,
+          "median": 0.3333,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 0.3333,
+          "median": 0.3333,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.75,
+          "median": 0.75,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 23872.01,
+          "median": 23872.01,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 5.0,
+          "median": 5.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 935.0,
+          "median": 935.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 244.0,
+          "median": 244.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "tool_agent::risk": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 0.6667,
+          "median": 0.6667,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 31014.04,
+          "median": 31014.04,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 7.0,
+          "median": 7.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 1064.0,
+          "median": 1064.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 370.0,
+          "median": 370.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      }
+    },
+    "by_split": {
+      "baseline_rag::dev": {
+        "total_runs": 3,
+        "completed_runs": 2,
+        "failed_runs": 1,
+        "completion_rate": 0.6667,
+        "exact_task_success": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "numeric_accuracy": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.375,
+          "median": 0.375,
+          "std": 0.1768,
+          "n": 2,
+          "ci95": 0.245
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 24571.875,
+          "median": 24571.875,
+          "std": 6516.1658,
+          "n": 2,
+          "ci95": 9030.945
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 512.0,
+          "median": 512.0,
+          "std": 4.2426,
+          "n": 2,
+          "ci95": 5.88
+        },
+        "completion_tokens": {
+          "mean": 237.5,
+          "median": 237.5,
+          "std": 34.6482,
+          "n": 2,
+          "ci95": 48.02
+        }
+      },
+      "evidence_verified::dev": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8333,
+          "median": 1.0,
+          "std": 0.2887,
+          "n": 3,
+          "ci95": 0.3267
+        },
+        "citation_recall": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "evidence_coverage": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 46347.0933,
+          "median": 32528.1,
+          "std": 26733.287,
+          "n": 3,
+          "ci95": 30251.5621
+        },
+        "tool_call_count": {
+          "mean": 14.0,
+          "median": 12.0,
+          "std": 4.3589,
+          "n": 3,
+          "ci95": 4.9326
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.3333,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "prompt_tokens": {
+          "mean": 1519.6667,
+          "median": 1112.0,
+          "std": 743.6493,
+          "n": 3,
+          "ci95": 841.5184
+        },
+        "completion_tokens": {
+          "mean": 578.0,
+          "median": 402.0,
+          "std": 361.6849,
+          "n": 3,
+          "ci95": 409.285
+        }
+      },
+      "tool_agent::dev": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "citation_recall": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "evidence_coverage": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 27703.1167,
+          "median": 28223.3,
+          "std": 3599.3182,
+          "n": 3,
+          "ci95": 4073.0119
+        },
+        "tool_call_count": {
+          "mean": 5.6667,
+          "median": 5.0,
+          "std": 1.1547,
+          "n": 3,
+          "ci95": 1.3067
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 932.3333,
+          "median": 935.0,
+          "std": 133.02,
+          "n": 3,
+          "ci95": 150.5264
+        },
+        "completion_tokens": {
+          "mean": 319.0,
+          "median": 343.0,
+          "std": 66.34,
+          "n": 3,
+          "ci95": 75.0708
+        }
+      }
+    },
+    "by_difficulty": {
+      "baseline_rag::easy": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 29179.5,
+          "median": 29179.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 509.0,
+          "median": 509.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 262.0,
+          "median": 262.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "baseline_rag::medium": {
+        "total_runs": 2,
+        "completed_runs": 1,
+        "failed_runs": 1,
+        "completion_rate": 0.5,
+        "exact_task_success": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 19964.25,
+          "median": 19964.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 515.0,
+          "median": 515.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 213.0,
+          "median": 213.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "evidence_verified::easy": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 29351.67,
+          "median": 29351.67,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 11.0,
+          "median": 11.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 1112.0,
+          "median": 1112.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 338.0,
+          "median": 338.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "evidence_verified::medium": {
+        "total_runs": 2,
+        "completed_runs": 2,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_recall": {
+          "mean": 0.8334,
+          "median": 0.8334,
+          "std": 0.2357,
+          "n": 2,
+          "ci95": 0.3266
+        },
+        "evidence_coverage": {
+          "mean": 0.8334,
+          "median": 0.8334,
+          "std": 0.2357,
+          "n": 2,
+          "ci95": 0.3266
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.625,
+          "median": 0.625,
+          "std": 0.1768,
+          "n": 2,
+          "ci95": 0.245
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 54844.805,
+          "median": 54844.805,
+          "std": 31560.5869,
+          "n": 2,
+          "ci95": 43740.7418
+        },
+        "tool_call_count": {
+          "mean": 15.5,
+          "median": 15.5,
+          "std": 4.9497,
+          "n": 2,
+          "ci95": 6.86
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.5,
+          "median": 1.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "prompt_tokens": {
+          "mean": 1723.5,
+          "median": 1723.5,
+          "std": 925.6028,
+          "n": 2,
+          "ci95": 1282.82
+        },
+        "completion_tokens": {
+          "mean": 698.0,
+          "median": 698.0,
+          "std": 418.6072,
+          "n": 2,
+          "ci95": 580.16
+        }
+      },
+      "tool_agent::easy": {
+        "total_runs": 1,
+        "completed_runs": 1,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.25,
+          "median": 0.25,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "latency_ms": {
+          "mean": 28223.3,
+          "median": 28223.3,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "tool_call_count": {
+          "mean": 5.0,
+          "median": 5.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "prompt_tokens": {
+          "mean": 798.0,
+          "median": 798.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "completion_tokens": {
+          "mean": 343.0,
+          "median": 343.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        }
+      },
+      "tool_agent::medium": {
+        "total_runs": 2,
+        "completed_runs": 2,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8334,
+          "median": 0.8334,
+          "std": 0.2357,
+          "n": 2,
+          "ci95": 0.3266
+        },
+        "citation_recall": {
+          "mean": 0.6666,
+          "median": 0.6666,
+          "std": 0.4714,
+          "n": 2,
+          "ci95": 0.6534
+        },
+        "evidence_coverage": {
+          "mean": 0.6666,
+          "median": 0.6666,
+          "std": 0.4714,
+          "n": 2,
+          "ci95": 0.6534
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.625,
+          "median": 0.625,
+          "std": 0.1768,
+          "n": 2,
+          "ci95": 0.245
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 27443.025,
+          "median": 27443.025,
+          "std": 5050.1778,
+          "n": 2,
+          "ci95": 6999.1894
+        },
+        "tool_call_count": {
+          "mean": 6.0,
+          "median": 6.0,
+          "std": 1.4142,
+          "n": 2,
+          "ci95": 1.96
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 999.5,
+          "median": 999.5,
+          "std": 91.2168,
+          "n": 2,
+          "ci95": 126.42
+        },
+        "completion_tokens": {
+          "mean": 307.0,
+          "median": 307.0,
+          "std": 89.0955,
+          "n": 2,
+          "ci95": 123.48
+        }
+      }
+    },
+    "by_company": {
+      "baseline_rag::C1": {
+        "total_runs": 3,
+        "completed_runs": 2,
+        "failed_runs": 1,
+        "completion_rate": 0.6667,
+        "exact_task_success": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "numeric_accuracy": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.7071,
+          "n": 2,
+          "ci95": 0.98
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "citation_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "evidence_coverage": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": null,
+          "median": null,
+          "std": null,
+          "n": 0,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.375,
+          "median": 0.375,
+          "std": 0.1768,
+          "n": 2,
+          "ci95": 0.245
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 24571.875,
+          "median": 24571.875,
+          "std": 6516.1658,
+          "n": 2,
+          "ci95": 9030.945
+        },
+        "tool_call_count": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 2,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 512.0,
+          "median": 512.0,
+          "std": 4.2426,
+          "n": 2,
+          "ci95": 5.88
+        },
+        "completion_tokens": {
+          "mean": 237.5,
+          "median": 237.5,
+          "std": 34.6482,
+          "n": 2,
+          "ci95": 48.02
+        }
+      },
+      "evidence_verified::C1": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8333,
+          "median": 1.0,
+          "std": 0.2887,
+          "n": 3,
+          "ci95": 0.3267
+        },
+        "citation_recall": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "evidence_coverage": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 46347.0933,
+          "median": 32528.1,
+          "std": 26733.287,
+          "n": 3,
+          "ci95": 30251.5621
+        },
+        "tool_call_count": {
+          "mean": 14.0,
+          "median": 12.0,
+          "std": 4.3589,
+          "n": 3,
+          "ci95": 4.9326
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.3333,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "prompt_tokens": {
+          "mean": 1519.6667,
+          "median": 1112.0,
+          "std": 743.6493,
+          "n": 3,
+          "ci95": 841.5184
+        },
+        "completion_tokens": {
+          "mean": 578.0,
+          "median": 402.0,
+          "std": 361.6849,
+          "n": 3,
+          "ci95": 409.285
+        }
+      },
+      "tool_agent::C1": {
+        "total_runs": 3,
+        "completed_runs": 3,
+        "failed_runs": 0,
+        "completion_rate": 1.0,
+        "exact_task_success": {
+          "mean": 0.6667,
+          "median": 1.0,
+          "std": 0.5774,
+          "n": 3,
+          "ci95": 0.6533
+        },
+        "numeric_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_validity_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "citation_precision": {
+          "mean": 0.8889,
+          "median": 1.0,
+          "std": 0.1924,
+          "n": 3,
+          "ci95": 0.2178
+        },
+        "citation_recall": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "evidence_coverage": {
+          "mean": 0.7778,
+          "median": 1.0,
+          "std": 0.3849,
+          "n": 3,
+          "ci95": 0.4356
+        },
+        "claim_support_rate": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "unsupported_claim_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "invalid_citation_rate": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "contradiction_recall": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 1,
+          "ci95": null
+        },
+        "abstention_accuracy": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_precision_at_k": {
+          "mean": 0.5,
+          "median": 0.5,
+          "std": 0.25,
+          "n": 3,
+          "ci95": 0.2829
+        },
+        "retrieval_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "retrieval_mrr": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "latency_ms": {
+          "mean": 27703.1167,
+          "median": 28223.3,
+          "std": 3599.3182,
+          "n": 3,
+          "ci95": 4073.0119
+        },
+        "tool_call_count": {
+          "mean": 5.6667,
+          "median": 5.0,
+          "std": 1.1547,
+          "n": 3,
+          "ci95": 1.3067
+        },
+        "retrieval_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "model_call_count": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std": 0.0,
+          "n": 3,
+          "ci95": 0.0
+        },
+        "prompt_tokens": {
+          "mean": 932.3333,
+          "median": 935.0,
+          "std": 133.02,
+          "n": 3,
+          "ci95": 150.5264
+        },
+        "completion_tokens": {
+          "mean": 319.0,
+          "median": 343.0,
+          "std": 66.34,
+          "n": 3,
+          "ci95": 75.0708
+        }
+      }
+    },
+    "statistical_note": "Pilot sample size (n=15 tasks across 3 templates) is exploratory and not statistically conclusive."
+  }
+}
